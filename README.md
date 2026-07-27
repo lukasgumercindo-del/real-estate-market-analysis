@@ -1,6 +1,8 @@
 # 📊 Real Estate Market Analytics | Power BI Dashboard
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge)
 
@@ -49,16 +51,18 @@ Este projeto foi desenhado com foco em **Business Intelligence e Tomada de Decis
 
 ## 🛠️ Tecnologias Utilizadas
 
-* **Power BI:** Modelagem de dados, criação de medidas e design do relatório executivo.
-* **SQL:** Consulta e tratamento prévio de visões (`views`) para otimização dos dados de origem.
+* **Python & Jupyter Notebook (`.ipynb`):** Análise exploratória de dados (EDA), limpeza e tratamento preliminar das bases de dados.
+* **Power BI:** Modelagem de dados, criação de medidas e design do relatório executivo interativo.
+* **SQL:** Consulta e estruturação prévia de visões (`views`) para otimização dos dados de origem.
 * **Git & GitHub:** Versionamento e documentação do projeto.
 
 ---
 
 ## 📂 Como Visualizar o Projeto
 
-1. Baixe o arquivo `.pbix` localizado na pasta raiz deste repositório.
-2. Abra o arquivo através do **Power BI Desktop**.
+1. Faça o download do repositório ou clone-o em sua máquina local.
+2. Para verificar a etapa de tratamento dos dados, abra o arquivo `.ipynb` no Jupyter Notebook ou VS Code.
+3. Para interagir com o relatório final, abra o arquivo `.pbix` localizado na pasta raiz através do **Power BI Desktop**.
 
 ---
 
